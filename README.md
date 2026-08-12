@@ -19,19 +19,22 @@
 
 ## 🧠 Who I Am
 
-```typescript
-const usmanGhani = {
-  title: "Software Engineer Student | Junior Python Developer",
-  stack: ["Python", "HTML & CSS", "JavaScript", "FastAPI", "Flask", "MongoDB", "SQLite", "GitHub"],
-  launchedProjects: [
-    "CRUD-Operations-FastAPI-with-MYSQL",
-    "AI-Automated-Agent"
-  ],
-  certifications: [],
-  status: "Learning, building, and shipping Python projects",
-  openTo: "Full-time / Internship opportunities as a Python Developer"
-};
+<table align="center">
+<tr>
+<td>
+
+```yaml
+👤 Title:        Software Engineer Student | Junior Python Developer
+🧰 Stack:         Python · HTML & CSS · JavaScript · FastAPI · Flask · MongoDB · SQLite · GitHub
+🚀 Projects:      CRUD-Operations-FastAPI-with-MYSQL, AI-Automated-Agent
+🎓 Certs:         —
+📌 Status:        Learning, building, and shipping Python projects
+💼 Open To:       Full-time / Internship opportunities as a Python Developer
 ```
+
+</td>
+</tr>
+</table>
 
 <br/>
 
